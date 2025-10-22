@@ -1,0 +1,17 @@
+[project]
+name = "2025-research-week"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyterlab>=4.4.9",
+    "matplotlib>=3.10.6",
+    "numpy>=2.3.3",
+    "onnx>=1.19.0",
+    "onnxruntime>=1.23.2",
+    "onnxscript>=0.5.4",
+    "torch>=2.8.0",
+    "torchvision>=0.23.0",
+    "tqdm>=4.67.1",
+]
